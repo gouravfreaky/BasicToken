@@ -1,4 +1,5 @@
 # BasicToken
+```bash
 // SPDX-License-Identifier: MIT
 pragma solidity ^0.8.30;
 
@@ -13,3 +14,4 @@ contract BasicToken is ERC20 {
         _mint(msg.sender, initialSupply * 10**decimals());
     }
 }
+```
